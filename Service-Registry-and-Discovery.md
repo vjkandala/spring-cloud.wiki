@@ -1,5 +1,5 @@
 
-
+Client
 
 @EnableEurekaClient
 
@@ -11,3 +11,5 @@ eureka client registry with eureka
        instance 
 
 https://stackoverflow.com/questions/57639611/what-is-the-use-of-fetchregistry-property-in-eureka-server
+
+@EnableEurekaServer
