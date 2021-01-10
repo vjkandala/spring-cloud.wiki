@@ -1,4 +1,7 @@
 Spring Cloud : Collection of opensource 
+https://www.youtube.com/watch?v=8WGuLpDYx5E&list=PLq3uEqRnr_2FQzG0XhFMGx9Uyyk8y-Q85&ab_channel=GreenLearner
+* Helps in building cloud native applications
+* Spring cloud applications works in distributed environment
 
 * Service Registration and Discovery - Netflix Eureka
 * Load Balancing - Ribbon
