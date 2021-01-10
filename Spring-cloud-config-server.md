@@ -22,13 +22,20 @@ Steps to Enables :
 
 * application.properties : 
 
-* server:
+server:
+
   port: 8090
+
 spring:
+
   cloud:
+
     config:
+
       server:
+
         git:
+
           uri: https://github.com/greenlearner01/cloud-config-props
 
  
