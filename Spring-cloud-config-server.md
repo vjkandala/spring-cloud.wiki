@@ -17,5 +17,18 @@ Spring cloud config server ?
 * It provides client and server support for externalizing configuration in the distributed system.
 * Configuration files will be in github
 
+Steps to Enables :
+* @EnableConfigServer 
+
+* application.properties : 
+server:
+  port: 8090
+spring:
+  cloud:
+    config:
+      server:
+        git:
+          uri: https://github.com/greenlearner01/cloud-config-props
+
  
 
