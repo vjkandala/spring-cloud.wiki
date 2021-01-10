@@ -1,1 +1,21 @@
 https://www.youtube.com/watch?v=kq8rVPnWiBY
+
+Why do we need config server ? (https://www.youtube.com/watch?v=8a7Ni00SAXw&list=PLq3uEqRnr_2FQzG0XhFMGx9Uyyk8y-Q85&index=2&ab_channel=GreenLearner)
+
+* configuration in distributed system ? 
+* If any change in properties need to be restarted
+
+What is config server ? 
+
+* changing configuration at runtime
+* No need to restart
+* Externalizing the configuration
+* Ideal for cloud native application
+
+Spring cloud config server ? 
+
+* It provides client and server support for externalizing configuration in the distributed system.
+* Configuration files will be in github
+
+ 
+
