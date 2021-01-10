@@ -22,11 +22,11 @@ Steps to Enables :
 
 * application.properties : 
 
-server:
+* server:
 
   port: 8090
 
-spring:
+* spring:
 
   cloud:
 
