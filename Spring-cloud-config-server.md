@@ -21,7 +21,8 @@ Steps to Enables :
 * @EnableConfigServer 
 
 * application.properties : 
-server:
+
+* server:
   port: 8090
 spring:
   cloud:
