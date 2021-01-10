@@ -37,7 +37,7 @@ Steps to Enables :
         git:
 
           uri: https://github.com/greenlearner01/cloud-config-props
-    name : "<Application-name>"
+    name : "Application-name"
 
  
 
