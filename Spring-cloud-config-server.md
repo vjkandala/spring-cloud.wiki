@@ -47,5 +47,8 @@ Steps to Enables :
 
 * * @ConfigrationProperties(prefix="value") //start with value in the application file
 
+* With out restarting how to see the config chnages ? 
+* * @RefreshScope and call localhost:8080/refresh end point
+
  
 
