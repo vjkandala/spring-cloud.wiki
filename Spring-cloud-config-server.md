@@ -39,5 +39,11 @@ Steps to Enables :
           uri: https://github.com/greenlearner01/cloud-config-props
     name : "Application-name"
 
+* @Value("${value : no value}") // No value is picked if value is not present in the configuration file
+
+* @Configuration // other way to access config names
+
+* * @ConfigrationProperties(prefix="value") //start with value in the application file
+
  
 
