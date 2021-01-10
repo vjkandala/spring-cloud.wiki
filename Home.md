@@ -1,13 +1,13 @@
 Spring Cloud : Collection of opensource 
 
-Service Registration and Discovery - Netflix Eureka
-Load Balancing - Ribbon
-Fault Tolerant - Hystrix
-Easy Integration - Fiegn Client
-Cross Cutting Concern - Zuul Proxy Gateway 
-Distributed Tracing - Sleuth and Zipkin  
+* Service Registration and Discovery - Netflix Eureka
+* Load Balancing - Ribbon
+* Fault Tolerant - Hystrix
+* Easy Integration - Fiegn Client
+* Cross Cutting Concern - Zuul Proxy Gateway 
+* Distributed Tracing - Sleuth and Zipkin  
 
-Zuul - It is not used, Spring cloud gateway is used.
+* Zuul - It is not used, Spring cloud gateway is used.
 
 https://medium.com/@jegasingamjeyanthasingam/api-gateway-with-zuul-63b8338b4071
 
