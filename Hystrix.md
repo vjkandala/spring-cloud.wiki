@@ -5,3 +5,4 @@ https://www.youtube.com/watch?v=wQogBRgIq_w
 * Closed,Open and Half Open
 * @EnableHystrix
 * @HystrixCommand(fallBackMethod="XYZ")
+* we can customise the hytrix in the application.properties
