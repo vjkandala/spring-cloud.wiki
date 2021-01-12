@@ -6,3 +6,4 @@ https://www.youtube.com/watch?v=wQogBRgIq_w
 * @EnableHystrix
 * @HystrixCommand(fallBackMethod="XYZ")
 * we can customise the hytrix in the application.properties
+* Hystrix dashboard will allows you to monitor metrics in real time
