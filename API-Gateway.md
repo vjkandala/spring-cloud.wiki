@@ -19,7 +19,7 @@ Zuul - API Gateway
 
 * @EnableZuulProxy
 * application.properties
-* * zuul.routes.<service-name>.url = http://localhost:8080/
+* * zuul.routes.service-name.url = http://localhost:8080/
 * Zuul Filter : Pre, Post, Error,route and custom
 * Pre -> Route -> Post 
 * class pre extends ZuulFilter - 
