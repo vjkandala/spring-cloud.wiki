@@ -13,3 +13,10 @@ DrawBacks :
 * High availibility - One Point Failure
 * Latency - Increase time between client and Microservice due to new layer Introduced
 * Complexity - Security Mapping
+
+Zuul - API Gateway 
+
+* @EnableZuulProxy
+* application.properties
+* * zuul.routes.<service-name>.url = http://localhost:8080/
+
