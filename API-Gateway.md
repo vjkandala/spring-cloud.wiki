@@ -16,8 +16,11 @@ DrawBacks :
 
 Zuul - API Gateway 
 
+* class pre extends ZuulFilter - 
+
 * @EnableZuulProxy
 * application.properties
 * * zuul.routes.<service-name>.url = http://localhost:8080/
 * Zuul Filter : Pre, Post, Error,route and custom
+* Pre -> Route -> Post 
 
