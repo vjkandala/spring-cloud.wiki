@@ -6,3 +6,7 @@ Client Vs Server Side Load Balancer
 - Server side load balancer is server only will take care not suitable for Microservices.
 - Netflox Ribbon
 - @LoadBalancer under restTemplate
+- Load Balancer Algorithms 
+ -- Round Robin
+ -- Least Connection
+ -- 
