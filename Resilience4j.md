@@ -62,6 +62,8 @@ https://www.youtube.com/watch?v=Z_viIJSGXJw&list=PLq3uEqRnr_2GlhVSqltfLtpO8GF4VI
 						
 						
 		@Bulkhead(name="bulkheadservice1",fallbackMethod="fallbackHeadBack")
+
+                https://www.vinsguru.com/bulkhead-pattern-microservice-design-patterns/
 				
 		
 		b. FixedThreadPool - Queue with fixed thread pool
